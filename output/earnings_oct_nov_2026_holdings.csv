@@ -6,7 +6,7 @@ Earnings Date,Timing,Symbol,Name,Category,Sector,Event,Current Price,Analyst Tar
 2026-11-04,AMC,RDW,Redwire Corporation,Industrials,Industrials,Q3 2026 Earnings Announcement,6.73,11.6,72.4,-0.1162,-0.09,22.55,-1.17,-0.276,1.68,,,1.62
 2026-11-05,BMO,COP,ConocoPhillips,Energy,Energy,Q3 2026 Earnings Announcement,138.48,152.7,10.3,3.003,3.27,8.89,9.54,11.41904,161.74,14.0,12.13,2.28
 2026-11-05,AMC,NET,"Cloudflare, Inc.",Technology,Technology,Q3 2026 Earnings Announcement,331.75,343.25,3.5,0.3456,0.38,9.95,-0.67,1.8633,116.78,,178.04,84.42
-2026-11-05,AMC,AFRM,"Affirm Holdings, Inc.",Finance,Financial Services,Q1 2027 Earnings Announcement,63.02,95.93,52.2,0.3856,0.47,21.89,5.76,4.88294,21.36,10.61,12.91,4.06
+2026-11-05,AMC,AFRM,"Affirm Holdings, Inc.",Finance,Financial Services,Q1 2027 Earnings Announcement,63.02,95.93,52.2,0.3856,0.47,21.89,5.76,4.88219,21.36,10.61,12.91,4.06
 2026-11-05,AMC,AKAM,"Akamai Technologies, Inc.",Technology,Technology,Q3 2026 Earnings Announcement,94.1,128.6,36.7,1.706,1.77,3.75,2.58,6.90914,13.07,33.69,13.62,2.97
 2026-11-05,AMC,IREN,IREN Limited,Finance,Financial Services,Q1 2027 Earnings Announcement,14.89,52.74,254.2,-0.6589,-0.66,-0.17,-3.81,0.27,6.32,,55.15,3.23
 2026-11-09,BMO,CEG,Constellation Energy Corporatio,Utilities,Utilities,Q3 2026 Earnings Announcement,239.7,337.86,41.0,3.8857,5.06,30.22,12.48,13.40093,83.72,19.16,17.89,2.75
@@ -18,7 +18,7 @@ Earnings Date,Timing,Symbol,Name,Category,Sector,Event,Current Price,Analyst Tar
 2026-11-17,AMC,NVDA,NVIDIA Corporation,Technology,Technology,Q3 2027 Earnings Announcement,152.55,242.26,58.8,2.5252,2.68,6.13,9.31,16.60528,3626.81,16.03,9.19,19.52
 2026-11-18,AMC,PANW,"Palo Alto Networks, Inc.",Technology,Technology,Q1 2027 Earnings Announcement,403.96,412.12,2.0,0.9907,1.05,5.99,0.61,4.92208,301.11,661.78,82.07,10.04
 2026-11-19,BMO,WMT,Walmart Inc.,Consumer Staples,Consumer Defensive,Q3 2027 Earnings Announcement,130.03,136.8,5.2,0.6424,0.65,1.18,2.62,3.22668,1009.64,48.36,40.3,10.11
-2026-11-23,TAS,DKS,Dick's Sporting Goods Inc,Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,150.55,167.9,11.5,1.4181,,,10.32,13.17337,13.68,14.79,11.43,2.58
+2026-11-23,TAS,DKS,Dick's Sporting Goods Inc,Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,150.55,167.9,11.5,1.4181,,,10.32,13.19523,13.68,14.79,11.41,2.58
 ,,GOOGL,Alphabet Inc.,Communication Services,Communication Services,No earnings date found,295.16,394.33,33.6,,,,19.19,15.40719,3583.33,15.2,19.16,6.18
 ,,AMZN,"Amazon.com, Inc.",Consumer Discretionary,Consumer Cyclical,No earnings date found,258.74,326.34,26.1,,,,12.37,10.92608,2747.83,20.39,23.68,4.38
 ,,META,"Meta Platforms, Inc.",Communication Services,Communication Services,No earnings date found,633.47,842.54,33.0,,,,29.34,35.67516,1607.77,21.37,17.76,6.78
@@ -40,7 +40,7 @@ Earnings Date,Timing,Symbol,Name,Category,Sector,Event,Current Price,Analyst Tar
 ,,VZ,Verizon Communications Inc.,Communication Services,Communication Services,No earnings date found,47.25,50.1,6.0,,,,3.92,5.30617,199.32,12.14,8.9,1.8
 ,,GEV,GE Vernova Inc.,Industrials,Industrials,No earnings date found,776.26,1148.46,47.9,,,,38.15,25.89968,194.62,18.77,29.97,22.24
 ,,T,AT&T Inc.,Communication Services,Communication Services,No earnings date found,23.1,27.41,18.7,,,,1.87,2.5958,156.35,11.9,8.9,1.57
-,,BMY,Bristol-Myers Squibb Company,Healthcare,Healthcare,No earnings date found,62.15,65.29,5.1,,,,4.51,6.68891,125.12,13.54,9.29,5.45
+,,BMY,Bristol-Myers Squibb Company,Healthcare,Healthcare,No earnings date found,62.15,65.29,5.1,,,,4.51,6.68855,125.12,13.54,9.29,5.45
 ,,FTNT,"Fortinet, Inc.",Technology,Technology,No earnings date found,144.42,144.68,0.2,,,,3.07,3.90142,102.48,44.9,37.02,58.38
 ,,VLO,Valero Energy Corporation,Energy,Energy,No earnings date found,339.65,413.47,21.7,,,,44.59,51.2229,91.99,7.11,6.63,3.99
 ,,PWR,"Quanta Services, Inc.",Industrials,Industrials,No earnings date found,596.25,769.78,29.1,,,,11.04,21.72309,87.48,52.0,27.45,8.98
