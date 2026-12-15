@@ -1,112 +1,112 @@
 Earnings Date,Timing,Symbol,Name,Category,Sector,Event,Current Price,Analyst Target Price,Upside to Target (%),EPS Estimate,Reported EPS,Surprise (%),Trailing EPS,Forward EPS,Market Cap ($B),Trailing P/E,Forward P/E,P/B
-2026-11-16,AMC,ATO,Atmos Energy Corporation,Utilities,Utilities,Q4 2026 Earnings Announcement,165.84,184.82,11.4,1.169,1.09,-6.76,8.52,9.81672,28.35,19.87,16.89,1.71
-2026-11-16,BMO,BIDU,"Baidu, Inc.",Communication Services,Communication Services,Q3 2026 Earnings Announcement,64.01,116.71,82.3,6.4888,6.78,4.49,2.9,5.7490587,21.26,17.75,11.13,0.73
-2026-11-16,BMO,TSN,"Tyson Foods, Inc.",Consumer Staples,Consumer Defensive,Q4 2026 Earnings Announcement,62.61,68.41,9.3,0.5885,0.61,3.65,1.28,4.53939,21.18,46.75,13.79,1.03
-2026-11-16,BMO,ARMK,Aramark,Industrials,Industrials,Q4 2026 Earnings Announcement,58.4,67.78,16.1,0.7693,0.71,-7.71,1.62,3.28597,15.45,35.62,17.77,4.19
-2026-11-16,TAS,FRHC,Freedom Holdings Corp.,Finance,Financial Services,Q2 2027 Earnings Announcement,185.48,,,,,,2.65,4.5,12.07,74.33,41.22,5.29
-2026-11-16,AMC,ACM,AECOM,Industrials,Industrials,Q4 2026 Earnings Announcement,82.97,97.04,17.0,1.5938,1.63,2.27,2.26,7.08388,10.47,35.61,11.71,3.3
-2026-11-16,BMO,XPEV,XPeng Inc.,Consumer Discretionary,Consumer Cyclical,Q3 2026 Earnings Announcement,9.22,15.28,65.8,-0.9066,-0.91,-0.38,-1.89,-0.19529222,9.37,,,2.33
-2026-11-16,AMC,XP,XP Inc.,Finance,Financial Services,Q3 2026 Earnings Announcement,14.68,19.85,35.2,2.8646,2.69,-6.1,10.35,2.321123,7.55,8.06,6.32,2.38
-2026-11-16,AMC,POWL,"Powell Industries, Inc.",Industrials,Industrials,Q4 2026 Earnings Announcement,149.27,206.25,38.2,1.5893,2.23,40.31,5.2,9.70392,5.64,25.51,15.38,8.03
-2026-11-16,AMC,PAGS,PagSeguro Digital Ltd.,Technology,Technology,Q3 2026 Earnings Announcement,7.3,10.11,38.6,2.1419,2.19,2.25,7.74,1.832243,2.02,5.33,3.98,0.94
-2026-11-16,AMC,INFQ,"Infleqtion, Inc.",Technology,Technology,Q3 2026 Earnings Announcement,8.48,18.14,113.9,-0.0469,-0.08,-70.58,-0.39,-0.31405,1.9,,,5.37
-2026-11-17,AMC,NVDA,NVIDIA Corporation,Technology,Technology,Q3 2027 Earnings Announcement,123.62,232.07,87.7,2.5252,2.68,6.13,9.31,16.62243,3060.72,13.53,7.44,19.52
-2026-11-17,BMO,HD,"The Home Depot, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,339.63,375.19,10.5,3.9542,3.86,-2.38,14.39,15.68439,343.51,23.96,21.65,18.77
-2026-11-17,BMO,DIS,Walt Disney Company (The),Communication Services,Communication Services,Q4 2026 Earnings Announcement,132.21,135.21,2.3,1.6909,1.77,4.68,5.63,8.58066,226.48,22.88,15.41,1.6
-2026-11-17,BMO,VIK,Viking Holdings Ltd,Consumer Discretionary,Consumer Cyclical,Q3 2026 Earnings Announcement,95.18,112.41,18.1,1.2819,1.11,-13.41,2.97,4.06925,43.93,33.03,23.39,19.57
-2026-11-17,BMO,AS,"Amer Sports, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2026 Earnings Announcement,30.18,47.82,58.4,0.3583,0.42,17.22,1.11,1.62893,17.7,27.54,18.53,2.13
-2026-11-17,BMO,TME,Tencent Music Entertainment Group,Communication Services,Communication Services,Q3 2026 Earnings Announcement,10.5,11.87,13.0,1.5022,1.55,3.18,2.84,1.0022794,15.17,11.39,10.48,2.09
-2026-11-17,BMO,KLAR,Klarna Group plc,Finance,Financial Services,Q3 2026 Earnings Announcement,14.75,18.97,28.6,-0.1332,-0.19,-42.64,-0.33,0.65795,5.85,,22.42,8.13
-2026-11-17,AMC,DLB,Dolby Laboratories,Industrials,Industrials,Q4 2026 Earnings Announcement,53.96,71.67,32.8,1.207,1.25,3.56,2.7,4.53667,5.1,19.78,11.89,2.11
-2026-11-17,BMO,SR,Spire Inc.,Utilities,Utilities,Q4 2026 Earnings Announcement,80.18,92.9,15.9,-1.0661,-0.99,7.14,8.35,6.18101,4.78,9.69,12.97,1.3
-2026-11-17,BMO,GFF,Griffon Corporation,Industrials,Industrials,Q4 2026 Earnings Announcement,96.21,124.86,29.8,1.6016,1.61,0.52,7.12,6.72167,4.4,13.7,14.31,13.74
-2026-11-17,AMC,CAAP,Corporacion America Airports SA,Industrials,Industrials,Q3 2026 Earnings Announcement,23.31,32.25,38.4,0.5953,0.48,-19.37,2287.54,2.29632,3.82,0.01,10.15,0.0
+2026-11-16,AMC,ATO,Atmos Energy Corporation,Utilities,Utilities,Q4 2026 Earnings Announcement,164.43,184.27,12.1,1.169,1.09,-6.76,8.52,9.81672,28.35,19.87,16.75,1.71
+2026-11-16,BMO,BIDU,"Baidu, Inc.",Communication Services,Communication Services,Q3 2026 Earnings Announcement,62.92,115.22,83.1,6.4888,6.78,4.49,2.9,5.7490587,21.26,17.75,10.94,0.73
+2026-11-16,BMO,TSN,"Tyson Foods, Inc.",Consumer Staples,Consumer Defensive,Q4 2026 Earnings Announcement,63.24,68.87,8.9,0.5885,0.61,3.65,1.28,4.56672,21.18,46.75,13.85,1.03
+2026-11-16,BMO,ARMK,Aramark,Industrials,Industrials,Q4 2026 Earnings Announcement,57.7,67.78,17.5,0.7693,0.71,-7.71,1.62,3.28597,15.45,35.62,17.56,4.19
+2026-11-16,TAS,FRHC,Freedom Holdings Corp.,Finance,Financial Services,Q2 2027 Earnings Announcement,186.17,,,,,,2.65,4.5,12.07,74.33,41.37,5.29
+2026-11-16,AMC,ACM,AECOM,Industrials,Industrials,Q4 2026 Earnings Announcement,81.97,97.04,18.4,1.5938,1.63,2.27,2.26,7.08388,10.47,35.61,11.57,3.3
+2026-11-16,BMO,XPEV,XPeng Inc.,Consumer Discretionary,Consumer Cyclical,Q3 2026 Earnings Announcement,9.09,15.3,68.4,-0.9066,-0.91,-0.38,-1.89,-0.19529222,9.37,,,2.33
+2026-11-16,AMC,XP,XP Inc.,Finance,Financial Services,Q3 2026 Earnings Announcement,14.64,19.81,35.3,2.8646,2.69,-6.1,10.35,2.321123,7.55,8.06,6.31,2.38
+2026-11-16,AMC,POWL,"Powell Industries, Inc.",Industrials,Industrials,Q4 2026 Earnings Announcement,152.12,206.25,35.6,1.5893,2.23,40.31,5.2,9.70392,5.64,25.51,15.68,8.03
+2026-11-16,AMC,PAGS,PagSeguro Digital Ltd.,Technology,Technology,Q3 2026 Earnings Announcement,7.34,10.09,37.6,2.1419,2.19,2.25,7.74,1.832243,2.02,5.33,4.0,0.94
+2026-11-16,AMC,INFQ,"Infleqtion, Inc.",Technology,Technology,Q3 2026 Earnings Announcement,9.06,18.14,100.4,-0.0469,-0.08,-70.58,-0.39,-0.31405,1.9,,,5.37
+2026-11-17,AMC,NVDA,NVIDIA Corporation,Technology,Technology,Q3 2027 Earnings Announcement,121.47,232.07,91.1,2.5252,2.68,6.13,9.31,16.62243,3060.72,13.53,7.31,19.52
+2026-11-17,BMO,HD,"The Home Depot, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,334.69,375.19,12.1,3.9542,3.86,-2.38,14.39,15.68439,343.51,23.96,21.34,18.77
+2026-11-17,BMO,DIS,Walt Disney Company (The),Communication Services,Communication Services,Q4 2026 Earnings Announcement,130.8,137.55,5.2,1.6909,1.77,4.68,5.63,8.5822,226.48,22.88,15.24,1.6
+2026-11-17,BMO,VIK,Viking Holdings Ltd,Consumer Discretionary,Consumer Cyclical,Q3 2026 Earnings Announcement,95.32,112.41,17.9,1.2819,1.11,-13.41,2.97,4.06925,43.93,33.03,23.42,19.57
+2026-11-17,BMO,AS,"Amer Sports, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2026 Earnings Announcement,29.44,47.82,62.4,0.3583,0.42,17.22,1.11,1.62893,17.7,27.54,18.07,2.13
+2026-11-17,BMO,TME,Tencent Music Entertainment Group,Communication Services,Communication Services,Q3 2026 Earnings Announcement,10.74,11.88,10.7,1.5022,1.55,3.18,2.84,1.0022794,15.17,11.39,10.71,2.09
+2026-11-17,BMO,KLAR,Klarna Group plc,Finance,Financial Services,Q3 2026 Earnings Announcement,14.52,18.97,30.7,-0.1332,-0.19,-42.64,-0.33,0.65795,5.85,,22.06,8.13
+2026-11-17,AMC,DLB,Dolby Laboratories,Industrials,Industrials,Q4 2026 Earnings Announcement,53.34,71.67,34.3,1.207,1.25,3.56,2.7,4.53667,5.1,19.78,11.76,2.11
+2026-11-17,BMO,SR,Spire Inc.,Utilities,Utilities,Q4 2026 Earnings Announcement,79.14,92.5,16.9,-1.0661,-0.99,7.14,8.35,6.18101,4.78,9.69,12.8,1.3
+2026-11-17,BMO,GFF,Griffon Corporation,Industrials,Industrials,Q4 2026 Earnings Announcement,95.06,124.86,31.3,1.6016,1.61,0.52,7.12,6.72167,4.4,13.7,14.14,13.74
+2026-11-17,AMC,CAAP,Corporacion America Airports SA,Industrials,Industrials,Q3 2026 Earnings Announcement,23.4,32.25,37.8,0.5953,0.48,-19.37,2287.54,2.29632,3.82,0.01,10.19,0.0
 2026-11-17,BMO,ATKR,Atkore Inc.,Industrials,Industrials,Q4 2026 Earnings Announcement,94.96,93.5,-1.5,1.8421,,,-4.83,6.39452,3.21,,14.85,2.06
-2026-11-17,AMC,GBDC,"Golub Capital BDC, Inc.",Finance,Financial Services,Q4 2026 Earnings Announcement,11.75,13.25,12.8,0.3337,0.08,-76.03,0.37,1.27,3.01,31.49,9.25,0.9
-2026-11-17,TAS,ALM,Almonty Industries Inc.,Materials,Basic Materials,Q3 2026 Earnings Announcement,7.47,20.32,172.0,0.1818,,,0.3,0.783288,2.15,28.76,9.54,8.19
-2026-11-18,AMC,PANW,"Palo Alto Networks, Inc.",Technology,Technology,Q1 2027 Earnings Announcement,430.13,419.94,-2.4,0.9907,1.05,5.99,0.61,4.92393,361.09,793.61,87.36,10.04
-2026-11-18,BMO,TJX,"The TJX Companies, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,138.39,165.15,19.3,1.3513,1.34,-0.84,5.52,5.69827,150.13,24.34,24.29,14.45
-2026-11-18,BMO,LOW,"Lowe's Companies, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,225.07,250.39,11.3,2.9103,3.1,6.52,11.96,12.61586,127.6,19.05,17.84,316.28
-2026-11-18,BMO,TGT,Target Corporation,Consumer Staples,Consumer Defensive,Q3 2027 Earnings Announcement,162.87,172.11,5.7,2.0925,2.65,26.64,10.77,9.76721,73.87,15.03,16.68,3.92
-2026-11-18,AMC,P,Everpure Inc,Technology,Technology,Q3 2027 Earnings Announcement,107.22,150.72,40.6,0.7908,0.86,8.75,0.86,4.29029,35.89,120.08,24.99,22.37
-2026-11-18,AMC,WWD,"Woodward, Inc.",Industrials,Industrials,Q4 2026 Earnings Announcement,361.43,423.73,17.2,2.5351,2.83,11.63,9.5,12.95506,19.51,33.64,27.9,7.95
-2026-11-18,AMC,UGI,UGI Corporation,Utilities,Utilities,Q4 2026 Earnings Announcement,31.86,41.5,30.3,-0.3487,-0.17,51.25,3.09,3.2825,7.19,10.39,9.71,1.48
-2026-11-18,AMC,CPA,"Copa Holdings, S.A.",Industrials,Industrials,Q3 2026 Earnings Announcement,153.29,183.75,19.9,3.8679,4.29,10.91,15.3,19.01482,6.46,10.26,8.06,1.81
-2026-11-18,BMO,GLBE,Global-E Online Ltd.,Consumer Discretionary,Consumer Cyclical,Q3 2026 Earnings Announcement,36.11,50.38,39.5,0.2294,0.47,104.88,1.27,2.09833,6.07,27.37,17.21,6.09
-2026-11-18,AMC,NJR,New Jersey Resources Corporation,Utilities,Utilities,Q4 2026 Earnings Announcement,53.06,59.86,12.8,0.1254,0.11,-12.28,3.63,3.66239,5.42,14.7,14.49,1.96
-2026-11-18,BMO,GLNG,Golar LNG Limited,Energy,Energy,Q3 2026 Earnings Announcement,42.42,65.83,55.2,-0.0233,0.13,657.94,1.39,0.54743,4.38,28.32,77.49,2.5
-2026-11-18,AMC,SNEX,StoneX Group Inc.,Finance,Financial Services,Q4 2026 Earnings Announcement,35.68,53.0,48.5,0.8986,0.66,-26.55,4.33,4.25,4.34,8.23,8.4,3.3
-2026-11-18,AMC,JOYY,JOYY Inc.,Communication Services,Communication Services,Q3 2026 Earnings Announcement,82.73,97.45,17.8,1.3581,1.36,0.14,0.21,6.52859,3.9,18.01,12.67,0.62
-2026-11-18,BMO,ZIM,ZIM Integrated Shipping Services Ltd.,Industrials,Industrials,Q3 2026 Earnings Announcement,31.95,30.05,-5.9,3.8456,6.88,78.91,7.0,6.7,3.53,4.18,4.77,0.75
-2026-11-18,AMC,HP,"Helmerich & Payne, Inc.",Energy,Energy,Q4 2026 Earnings Announcement,32.42,44.81,38.2,0.2453,0.36,46.76,-5.7,2.87682,3.29,,11.27,1.78
-2026-11-18,BMO,BLSH,Bullish,Technology,Technology,Q3 2026 Earnings Announcement,21.29,35.08,64.8,0.0894,0.12,34.23,-5.68,0.7616,3.18,,27.95,1.72
-2026-11-18,AMC,SBLK,Star Bulk Carriers Corp.,Industrials,Industrials,Q3 2026 Earnings Announcement,26.12,34.22,31.0,1.2141,1.28,5.43,3.66,3.85708,3.15,7.67,6.77,1.27
-2026-11-18,AMC,KLIC,"Kulicke and Soffa Industries, Inc.",Technology,Technology,Q4 2026 Earnings Announcement,55.81,73.67,32.0,1.4586,1.52,4.21,2.18,7.65,3.06,26.44,7.3,6.86
-2026-11-18,BMO,PONY,Pony AI Inc.,Technology,Technology,Q3 2026 Earnings Announcement,3.0,13.96,365.3,-0.1765,-0.11,37.68,-0.44,-0.64996,1.31,,,1.9
-2026-11-19,BMO,WMT,Walmart Inc.,Consumer Staples,Consumer Defensive,Q3 2027 Earnings Announcement,122.6,136.8,11.6,0.6424,0.65,1.18,2.62,3.2283,971.44,46.53,37.98,10.11
-2026-11-19,BMO,BABA,Alibaba Group Holding Limited,Consumer Discretionary,Consumer Cyclical,Q2 2027 Earnings Announcement,85.35,156.78,83.7,11.3861,8.1,-28.86,5.97,9.073028,216.79,12.42,9.41,1.52
-2026-11-19,BMO,PDD,PDD Holdings Inc.,Consumer Discretionary,Consumer Cyclical,Q3 2026 Earnings Announcement,86.08,113.19,31.5,19.213,21.04,9.51,15.64,12.614209,124.49,9.03,6.82,1.56
-2026-11-19,AMC,INTU,Intuit Inc.,Technology,Technology,Q1 2027 Earnings Announcement,276.06,356.21,29.0,2.7418,2.91,6.13,17.51,25.90136,73.11,15.18,10.66,5.16
-2026-11-19,BMO,NTES,"NetEase, Inc.",Communication Services,Communication Services,Q3 2026 Earnings Announcement,108.59,151.92,39.9,16.4312,14.21,-13.52,10.01,10.253421,68.6,14.22,10.59,2.99
-2026-11-19,AMC,ROST,"Ross Stores, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,192.96,264.79,37.2,1.916,1.91,-0.31,8.27,9.00985,61.56,23.15,21.42,12.03
-2026-11-19,AMC,KEYS,"Keysight Technologies, Inc.",Technology,Technology,Q4 2026 Earnings Announcement,303.38,388.17,27.9,3.4385,3.61,4.99,8.76,17.29023,50.26,33.22,17.55,7.32
-2026-11-19,AMC,BSP,Bending Spoons S.p.A.,Technology,Technology,Q3 2026 Earnings Announcement,40.86,50.75,24.2,0.3064,0.42,37.08,0.4,2.05417,26.84,104.52,19.89,8.11
-2026-11-19,BMO,WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,179.6,245.67,36.8,2.2094,2.19,-0.88,10.2,10.42661,22.54,18.46,17.23,13.88
-2026-11-19,BMO,WMG,Warner Music Group Corp.,Communication Services,Communication Services,Q4 2026 Earnings Announcement,33.3,39.47,18.5,0.3677,0.34,-7.53,1.41,1.97208,17.29,23.33,16.89,15.5
-2026-11-19,BMO,FUTU,Futu Holdings Limited,Finance,Financial Services,Q3 2026 Earnings Announcement,88.37,148.07,67.6,22.9942,23.75,3.29,9.89,11.433377,12.36,8.73,7.73,2.87
-2026-11-19,BMO,YMM,Full Truck Alliance Co. Ltd.,Technology,Technology,Q3 2026 Earnings Announcement,9.3,12.44,33.8,1.334,1.38,3.45,0.22,0.8870163,9.38,13.45,10.48,1.4
-2026-11-19,AMC,ESTC,Elastic N.V.,Technology,Technology,Q2 2027 Earnings Announcement,76.44,101.96,33.4,0.8261,0.94,13.79,3.81,3.9788,8.12,19.0,19.21,7.2
-2026-11-19,AMC,GAP,"The Gap, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,19.98,24.21,21.2,0.7855,0.82,4.39,3.58,2.50186,7.12,5.38,7.99,1.85
-2026-11-19,AMC,ESE,ESCO Technologies Inc.,Technology,Technology,Q4 2026 Earnings Announcement,221.98,326.2,47.0,2.621,2.67,1.87,5.67,11.28148,6.89,46.8,19.68,4.1
-2026-11-19,BMO,VVV,Valvoline Inc.,Consumer Discretionary,Consumer Cyclical,Q4 2026 Earnings Announcement,37.5,43.69,16.5,0.4253,0.42,-1.25,0.67,2.36328,4.83,56.22,15.87,9.0
-2026-11-19,BMO,ROAD,"Construction Partners, Inc.",Industrials,Industrials,Q4 2026 Earnings Announcement,72.46,103.71,43.1,1.0897,1.01,-7.31,2.52,3.732,4.22,29.71,19.41,4.54
-2026-11-19,BMO,MANU,Manchester United PLC,Communication Services,Communication Services,Q1 2027 Earnings Announcement,23.36,22.67,-3.0,-0.0102,-0.07601000000000001,-645.2,-0.32,0.0401826,4.18,,581.35,21.16
-2026-11-19,AMC,POST,"Post Holdings, Inc.",Consumer Staples,Consumer Defensive,Q4 2026 Earnings Announcement,76.82,99.17,29.1,1.8192,1.84,1.14,5.85,7.11363,3.37,10.64,10.8,1.04
-2026-11-19,BMO,MMS,"Maximus, Inc.",Industrials,Industrials,Q4 2026 Earnings Announcement,65.08,92.5,42.1,1.8685,2.11,12.92,7.27,8.36,3.36,8.56,7.78,1.52
-2026-11-19,BMO,BBWI,"Bath & Body Works, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,15.69,23.2,47.9,0.1213,0.26,114.34,3.66,2.66762,3.16,4.26,5.88,1379.67
-2026-11-19,BMO,DAO,"Youdao, Inc.",Consumer Staples,Consumer Defensive,Q3 2026 Earnings Announcement,17.02,19.72,15.9,0.2212,0.38,71.79,1.33,0.34707567,2.03,84.41,49.04,100.66
-2026-11-19,AMC,BULL,Webull Corporation,Technology,Technology,Q3 2026 Earnings Announcement,3.71,10.0,169.5,0.0612,0.11,79.74,0.08,0.35,2.02,47.34,10.6,3.32
+2026-11-17,AMC,GBDC,"Golub Capital BDC, Inc.",Finance,Financial Services,Q4 2026 Earnings Announcement,11.62,13.25,14.1,0.3337,0.08,-76.03,0.37,1.27,3.01,31.49,9.15,0.9
+2026-11-17,TAS,ALM,Almonty Industries Inc.,Materials,Basic Materials,Q3 2026 Earnings Announcement,7.4,20.35,174.8,0.1818,,,0.3,0.783288,2.15,28.76,9.45,8.19
+2026-11-18,AMC,PANW,"Palo Alto Networks, Inc.",Technology,Technology,Q1 2027 Earnings Announcement,441.89,421.96,-4.5,0.9907,1.05,5.99,0.61,4.92393,361.09,793.61,89.74,10.04
+2026-11-18,BMO,TJX,"The TJX Companies, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,136.82,165.15,20.7,1.3513,1.34,-0.84,5.52,5.69827,150.13,24.34,24.01,14.45
+2026-11-18,BMO,LOW,"Lowe's Companies, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,220.94,250.06,13.2,2.9103,3.1,6.52,11.96,12.61586,127.6,19.05,17.51,316.28
+2026-11-18,BMO,TGT,Target Corporation,Consumer Staples,Consumer Defensive,Q3 2027 Earnings Announcement,161.52,172.11,6.6,2.0925,2.65,26.64,10.77,9.76721,73.87,15.03,16.54,3.92
+2026-11-18,AMC,P,Everpure Inc,Technology,Technology,Q3 2027 Earnings Announcement,109.24,150.72,38.0,0.7908,0.86,8.75,0.86,4.29029,35.89,120.08,25.46,22.37
+2026-11-18,AMC,WWD,"Woodward, Inc.",Industrials,Industrials,Q4 2026 Earnings Announcement,362.83,423.73,16.8,2.5351,2.83,11.63,9.5,12.95506,19.51,33.64,28.01,7.95
+2026-11-18,AMC,UGI,UGI Corporation,Utilities,Utilities,Q4 2026 Earnings Announcement,31.2,41.5,33.0,-0.3487,-0.17,51.25,3.09,3.2825,7.19,10.39,9.5,1.48
+2026-11-18,AMC,CPA,"Copa Holdings, S.A.",Industrials,Industrials,Q3 2026 Earnings Announcement,156.42,183.75,17.5,3.8679,4.29,10.91,15.3,19.01482,6.46,10.26,8.23,1.81
+2026-11-18,BMO,GLBE,Global-E Online Ltd.,Consumer Discretionary,Consumer Cyclical,Q3 2026 Earnings Announcement,36.18,50.38,39.3,0.2294,0.47,104.88,1.27,2.09833,6.07,27.37,17.24,6.09
+2026-11-18,AMC,NJR,New Jersey Resources Corporation,Utilities,Utilities,Q4 2026 Earnings Announcement,52.08,59.86,14.9,0.1254,0.11,-12.28,3.63,3.66239,5.42,14.7,14.22,1.96
+2026-11-18,BMO,GLNG,Golar LNG Limited,Energy,Energy,Q3 2026 Earnings Announcement,42.58,65.83,54.6,-0.0233,0.13,657.94,1.39,0.54743,4.38,28.32,77.78,2.5
+2026-11-18,AMC,SNEX,StoneX Group Inc.,Finance,Financial Services,Q4 2026 Earnings Announcement,34.63,53.0,53.0,0.8986,0.66,-26.55,4.33,4.25,4.34,8.23,8.15,3.3
+2026-11-18,AMC,JOYY,JOYY Inc.,Communication Services,Communication Services,Q3 2026 Earnings Announcement,83.12,98.45,18.4,1.3581,1.36,0.14,0.21,6.52859,3.9,18.01,12.73,0.62
+2026-11-18,BMO,ZIM,ZIM Integrated Shipping Services Ltd.,Industrials,Industrials,Q3 2026 Earnings Announcement,32.24,30.05,-6.8,3.8456,6.88,78.91,7.0,6.7,3.53,4.18,4.81,0.75
+2026-11-18,AMC,HP,"Helmerich & Payne, Inc.",Energy,Energy,Q4 2026 Earnings Announcement,31.67,44.81,41.5,0.2453,0.36,46.76,-5.7,2.87682,3.29,,11.01,1.78
+2026-11-18,BMO,BLSH,Bullish,Technology,Technology,Q3 2026 Earnings Announcement,21.99,35.08,59.5,0.0894,0.12,34.23,-5.68,0.7616,3.18,,28.87,1.72
+2026-11-18,AMC,SBLK,Star Bulk Carriers Corp.,Industrials,Industrials,Q3 2026 Earnings Announcement,26.04,34.22,31.4,1.2141,1.28,5.43,3.66,3.85708,3.15,7.67,6.75,1.27
+2026-11-18,AMC,KLIC,"Kulicke and Soffa Industries, Inc.",Technology,Technology,Q4 2026 Earnings Announcement,55.94,73.67,31.7,1.4586,1.52,4.21,2.18,7.65,3.06,26.44,7.31,6.86
+2026-11-18,BMO,PONY,Pony AI Inc.,Technology,Technology,Q3 2026 Earnings Announcement,2.86,13.88,384.5,-0.1765,-0.11,37.68,-0.44,-0.64996,1.31,,,1.9
+2026-11-19,BMO,WMT,Walmart Inc.,Consumer Staples,Consumer Defensive,Q3 2027 Earnings Announcement,121.52,136.8,12.6,0.6424,0.65,1.18,2.62,3.2283,971.44,46.53,37.64,10.11
+2026-11-19,BMO,BABA,Alibaba Group Holding Limited,Consumer Discretionary,Consumer Cyclical,Q2 2027 Earnings Announcement,84.04,155.34,84.8,11.3861,8.1,-28.86,5.97,9.073028,216.79,12.42,9.26,1.52
+2026-11-19,BMO,PDD,PDD Holdings Inc.,Consumer Discretionary,Consumer Cyclical,Q3 2026 Earnings Announcement,87.71,113.89,29.8,19.213,21.04,9.51,15.64,12.614209,124.49,9.03,6.95,1.56
+2026-11-19,AMC,INTU,Intuit Inc.,Technology,Technology,Q1 2027 Earnings Announcement,274.12,356.21,29.9,2.7418,2.91,6.13,17.51,25.90136,73.11,15.18,10.58,5.16
+2026-11-19,BMO,NTES,"NetEase, Inc.",Communication Services,Communication Services,Q3 2026 Earnings Announcement,108.54,151.53,39.6,16.4312,14.21,-13.52,10.01,10.253421,68.6,14.22,10.59,2.99
+2026-11-19,AMC,ROST,"Ross Stores, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,192.8,264.79,37.3,1.916,1.91,-0.31,8.27,9.00985,61.56,23.15,21.4,12.03
+2026-11-19,AMC,KEYS,"Keysight Technologies, Inc.",Technology,Technology,Q4 2026 Earnings Announcement,305.35,382.67,25.3,3.4385,3.61,4.99,8.76,17.29023,50.26,33.22,17.66,7.32
+2026-11-19,AMC,BSP,Bending Spoons S.p.A.,Technology,Technology,Q3 2026 Earnings Announcement,40.39,50.75,25.6,0.3064,0.42,37.08,0.4,2.06652,26.84,104.52,19.54,8.11
+2026-11-19,BMO,WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,178.91,245.67,37.3,2.2094,2.19,-0.88,10.2,10.42661,22.54,18.46,17.16,13.88
+2026-11-19,BMO,WMG,Warner Music Group Corp.,Communication Services,Communication Services,Q4 2026 Earnings Announcement,33.39,39.47,18.2,0.3677,0.34,-7.53,1.41,1.97208,17.29,23.33,16.93,15.5
+2026-11-19,BMO,FUTU,Futu Holdings Limited,Finance,Financial Services,Q3 2026 Earnings Announcement,88.04,148.06,68.2,22.9942,23.75,3.29,9.89,11.433377,12.36,8.73,7.7,2.87
+2026-11-19,BMO,YMM,Full Truck Alliance Co. Ltd.,Technology,Technology,Q3 2026 Earnings Announcement,9.26,12.46,34.4,1.334,1.38,3.45,0.22,0.8870163,9.38,13.45,10.45,1.4
+2026-11-19,AMC,ESTC,Elastic N.V.,Technology,Technology,Q2 2027 Earnings Announcement,77.77,101.96,31.1,0.8261,0.94,13.79,3.81,3.9788,8.12,19.0,19.55,7.2
+2026-11-19,AMC,GAP,"The Gap, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,19.61,24.21,23.5,0.7855,0.82,4.39,3.58,2.50186,7.12,5.38,7.84,1.85
+2026-11-19,AMC,ESE,ESCO Technologies Inc.,Technology,Technology,Q4 2026 Earnings Announcement,220.64,326.2,47.8,2.621,2.67,1.87,5.67,11.28148,6.89,46.8,19.56,4.1
+2026-11-19,BMO,VVV,Valvoline Inc.,Consumer Discretionary,Consumer Cyclical,Q4 2026 Earnings Announcement,36.88,43.69,18.5,0.4253,0.42,-1.25,0.67,2.36328,4.83,56.22,15.61,9.0
+2026-11-19,BMO,ROAD,"Construction Partners, Inc.",Industrials,Industrials,Q4 2026 Earnings Announcement,71.26,103.71,45.5,1.0897,1.01,-7.31,2.52,3.732,4.22,29.71,19.09,4.54
+2026-11-19,BMO,MANU,Manchester United PLC,Communication Services,Communication Services,Q1 2027 Earnings Announcement,23.13,22.69,-1.9,-0.0102,-0.07601000000000001,-645.2,-0.32,0.0401826,4.18,,575.62,21.16
+2026-11-19,AMC,POST,"Post Holdings, Inc.",Consumer Staples,Consumer Defensive,Q4 2026 Earnings Announcement,75.54,99.17,31.3,1.8192,1.84,1.14,5.85,7.11363,3.37,10.64,10.62,1.04
+2026-11-19,BMO,MMS,"Maximus, Inc.",Industrials,Industrials,Q4 2026 Earnings Announcement,64.0,92.5,44.5,1.8685,2.11,12.92,7.27,8.36,3.36,8.56,7.65,1.52
+2026-11-19,BMO,BBWI,"Bath & Body Works, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,15.38,23.2,50.9,0.1213,0.26,114.34,3.66,2.66762,3.16,4.26,5.76,1379.67
+2026-11-19,BMO,DAO,"Youdao, Inc.",Consumer Staples,Consumer Defensive,Q3 2026 Earnings Announcement,17.26,19.74,14.4,0.2212,0.38,71.79,1.33,0.34707567,2.03,84.41,49.73,100.66
+2026-11-19,AMC,BULL,Webull Corporation,Technology,Technology,Q3 2026 Earnings Announcement,3.58,10.0,178.9,0.0612,0.11,79.74,0.08,0.35,2.02,47.34,10.24,3.32
 2026-11-20,BMO,WBD,"Warner Bros. Discovery, Inc.",Communication Services,Communication Services,Q3 2026 Earnings Announcement,30.95,30.62,-1.1,-0.0201,,,-1.27,-0.025,77.38,,,2.04
-2026-11-20,BMO,BJ,"BJ's Wholesale Club Holdings, I",Consumer Staples,Consumer Defensive,Q3 2027 Earnings Announcement,99.87,110.81,11.0,1.2922,1.73,33.88,5.16,5.02967,12.61,19.05,19.86,5.8
+2026-11-20,BMO,BJ,"BJ's Wholesale Club Holdings, I",Consumer Staples,Consumer Defensive,Q3 2027 Earnings Announcement,95.67,110.81,15.8,1.2922,1.73,33.88,5.16,5.02967,12.61,19.05,19.02,5.8
 2026-11-20,BMO,MOG.A,Moog Inc,Industrials,Aerospace & Defense,Q4 2026 Earnings Announcement,,,,2.7724,3.39,22.28,13.1,,10.61,25.27,,5.29
-2026-11-20,BMO,FRO,Frontline plc,Energy,Energy,Q3 2026 Earnings Announcement,41.56,58.75,41.4,2.3145,2.38,2.83,9.38,7.25715,9.64,4.62,5.73,3.61
-2026-11-20,BMO,IESC,"IES Holdings, Inc.",Industrials,Industrials,Q4 2026 Earnings Announcement,174.09,316.0,81.5,2.8662,4.5,57.0,13.26,14.75,7.0,13.04,11.8,9.08
-2026-11-20,BMO,BKE,"Buckle, Inc. (The)",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,39.45,46.0,16.6,0.8838,0.94,6.36,4.34,4.01542,2.03,9.17,9.82,4.86
-2026-11-20,BMO,RLX,RLX Technology Inc.,Consumer Staples,Consumer Defensive,Q3 2026 Earnings Announcement,1.7,2.4,41.2,0.2323,0.175,-24.67,0.73,0.15210691,2.02,14.33,11.18,0.9
-2026-11-23,BMO,CRWD,"CrowdStrike Holdings, Inc.",Technology,Technology,Q3 2027 Earnings Announcement,227.34,256.24,12.7,0.3176,0.34,7.05,0.06,1.65929,236.3,4042.0,137.01,38.1
-2026-11-23,AMC,HPE,Hewlett Packard Enterprise Company,Technology,Technology,Q4 2026 Earnings Announcement,41.45,64.39,55.3,1.2998,1.43,10.02,3.09,5.94401,54.65,12.33,6.97,2.47
-2026-11-23,AMC,A,"Agilent Technologies, Inc.",Healthcare,Healthcare,Q4 2026 Earnings Announcement,174.7,201.13,15.1,1.7605,1.86,5.65,5.14,7.54084,49.83,34.2,23.17,6.21
-2026-11-23,BMO,ZS,"Zscaler, Inc.",Technology,Technology,Q1 2027 Earnings Announcement,253.71,259.73,2.4,1.1944,1.23,2.98,-0.4,5.68848,41.29,,44.6,9.41
-2026-11-23,AMC,ZM,"Zoom Communications, Inc.",Technology,Technology,Q3 2027 Earnings Announcement,86.84,113.12,30.3,1.5301,1.59,3.91,9.84,6.41068,27.45,9.29,13.55,2.37
-2026-11-23,AMC,SYM,Symbotic Inc.,Industrials,Industrials,Q4 2026 Earnings Announcement,30.73,56.15,82.7,0.155,0.17,9.68,0.21,1.08557,19.04,690.52,28.31,34.65
-2026-11-23,AMC,J,Jacobs Solutions Inc.,Industrials,Industrials,Q4 2026 Earnings Announcement,147.7,173.4,17.4,2.1671,2.2,1.52,3.21,9.42429,17.26,45.22,15.67,4.83
-2026-11-23,AMC,SMTC,Semtech Corporation,Technology,Technology,Q3 2027 Earnings Announcement,107.04,192.53,79.9,1.149,1.17,1.83,2.51,6.85953,9.77,38.25,15.6,14.96
-2026-11-23,AMC,AMTM,Amentum Holdings Inc,Industrials,Industrials,Q4 2026 Earnings Announcement,24.86,30.75,23.7,0.6732,0.71,5.47,1.38,3.02142,6.14,18.17,8.23,0.91
-2026-11-23,AMC,CENT,Central Garden & Pet Company,Consumer Staples,Consumer Defensive,Q4 2026 Earnings Announcement,35.39,45.33,28.1,-0.0592,-0.04,32.43,3.03,3.17048,2.04,10.87,11.16,1.25
-2026-11-24,AMC,DELL,Dell Technologies Inc.,Technology,Technology,Q3 2027 Earnings Announcement,298.61,477.24,59.8,6.7212,9.45,40.6,23.78,34.7815,190.87,12.31,8.59,9.4
-2026-11-24,BMO,ADI,"Analog Devices, Inc.",Technology,Technology,Q4 2026 Earnings Announcement,326.83,441.66,35.1,3.9221,4.06,3.52,10.22,19.79483,163.39,32.69,16.51,5.9
-2026-11-24,BMO,MDT,Medtronic plc,Healthcare,Healthcare,Q2 2027 Earnings Announcement,93.36,108.07,15.8,1.3447,1.34,-0.35,5.2,6.30661,111.97,16.81,14.8,2.18
-2026-11-24,AMC,ADSK,"Autodesk, Inc.",Technology,Technology,Q3 2027 Earnings Announcement,225.81,308.42,36.6,3.1296,3.2,2.25,8.8,14.26543,47.72,25.63,15.83,14.11
-2026-11-24,AMC,WDAY,Workday Inc,Technology,Technology,Q3 2027 Earnings Announcement,163.14,200.69,23.0,2.7951,2.82,0.89,4.95,13.15639,42.06,34.03,12.4,7.61
-2026-11-24,BMO,DLTR,Dollar Tree Inc,Consumer Staples,Consumer Defensive,Q3 2027 Earnings Announcement,145.93,153.85,5.4,0.9247,1.16,25.45,8.23,7.99219,27.49,17.18,18.26,7.5
-2026-11-24,AMC,HPQ,HP Inc.,Technology,Technology,Q4 2026 Earnings Announcement,27.52,28.08,2.0,0.7559,0.83,9.8,2.62,3.5415,24.48,10.09,7.77,48.65
-2026-11-24,BMO,BBY,"Best Buy Co., Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,94.23,100.19,6.3,1.5022,1.62,7.84,7.02,7.37661,19.67,13.24,12.77,6.24
-2026-11-24,BMO,SJM,The J. M. Smucker Company,Consumer Staples,Consumer Defensive,Q2 2027 Earnings Announcement,127.48,143.81,12.8,2.5895,3.2,23.58,2.2,10.99941,13.85,58.47,11.59,2.38
-2026-11-24,BMO,BURL,"Burlington Stores, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,223.7,323.0,44.4,1.7533,1.7,-3.04,11.16,13.05585,13.77,19.26,17.13,7.31
-2026-11-24,AMC,NTNX,"Nutanix, Inc.",Technology,Technology,Q1 2027 Earnings Announcement,44.52,70.27,57.8,0.6175,0.73,18.22,5.43,2.68586,12.31,7.75,16.58,21.33
-2026-11-24,BMO,DKS,Dick's Sporting Goods Inc,Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,132.28,167.07,26.3,1.419,1.94,36.72,10.32,13.17754,11.11,12.01,10.04,2.58
-2026-11-24,BMO,ANF,Abercrombie & Fitch Company,Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,182.4,190.36,4.4,3.1326,3.82,21.94,13.14,13.41017,7.56,12.88,13.6,4.87
-2026-11-24,AMC,URBN,"Urban Outfitters, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,71.49,86.36,20.8,1.5566,1.55,-0.42,6.68,6.74404,6.56,11.18,10.6,2.55
-2026-11-24,BMO,VIPS,Vipshop Holdings Limited,Consumer Discretionary,Consumer Cyclical,Q3 2026 Earnings Announcement,12.33,15.02,21.8,2.8254,2.64,-6.56,102.66,2.4318538,5.96,3.93,5.07,0.89
-2026-11-24,BMO,MMED,"MiniMed Group, Inc.",Healthcare,Healthcare,Q2 2027 Earnings Announcement,20.08,26.44,31.7,0.114,0.22,92.98,-1.35,1.10238,5.49,,18.22,1.4
-2026-11-24,BMO,DY,"Dycom Industries, Inc.",Industrials,Industrials,Q3 2027 Earnings Announcement,172.95,291.64,68.6,4.6997,5.23,11.28,10.54,20.18206,5.15,16.13,8.57,3.23
-2026-11-24,BMO,BILI,Bilibili Inc.,Communication Services,Communication Services,Q3 2026 Earnings Announcement,12.93,19.71,52.4,1.8192,1.85,1.69,3.45,1.2556741,4.94,21.0,10.3,2.9
-2026-11-24,BMO,KSS,Kohl's Corporation,Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,22.75,23.96,5.3,-0.0017,1.76,103629.41,4.4,1.86822,2.49,4.82,12.18,0.63
-2026-11-24,BMO,KC,Kingsoft Cloud Holdings Limited,Technology,Technology,Q3 2026 Earnings Announcement,6.98,14.47,107.3,-0.2246,-0.2,10.95,-0.16,0.027919209,2.19,,250.01,2.1
-2026-11-24,AMC,AMBA,Ambarella Inc,Technology,Technology,Q3 2027 Earnings Announcement,29.8,51.8,73.8,0.3233,0.28,-13.39,-1.23,0.02909,1.38,,1024.41,4.29
-2026-11-24,AMC,CLSK,"CleanSpark, Inc.",Finance,Financial Services,Q4 2026 Earnings Announcement,4.25,17.7,316.5,-0.2326,0.04,117.2,-3.62,-2.17333,1.11,,,4.21
-2026-11-25,BMO,DE,Deere & Company,Industrials,Industrials,Q4 2026 Earnings Announcement,626.12,705.97,12.8,4.1688,3.89,-6.69,17.95,26.46296,169.65,34.92,23.66,6.37
-2026-11-25,BMO,BZ,KANZHUN LIMITED - American Depo,Communication Services,Communication Services,Q3 2026 Earnings Announcement,15.35,19.15,24.8,1.9289,2.34,21.31,3.77,1.4278598,7.06,13.31,10.75,2.4
-2026-11-27,AMC,DIDIY,DiDi Global Inc.,Technology,Technology,Q3 2026 Earnings Announcement,3.03,5.1,68.2,-0.3502,-0.18,48.6,0.6,0.2062802,12.4,108.1,14.69,1.15
-2026-11-30,AMC,RBRK,"Rubrik, Inc.",Technology,Technology,Q3 2027 Earnings Announcement,99.55,125.18,25.7,0.0838,0.27,222.2,-1.17,0.86887,21.81,,114.57,-45.8
-2026-11-30,BMO,CHA,Chagee Holdings Limited,Consumer Discretionary,Consumer Cyclical,Q3 2026 Earnings Announcement,13.87,15.43,11.3,2.729,2.76,1.14,7.47,1.6274465,2.46,11.47,8.52,1.8
+2026-11-20,BMO,FRO,Frontline plc,Energy,Energy,Q3 2026 Earnings Announcement,41.37,58.75,42.0,2.3145,2.38,2.83,9.38,7.25715,9.64,4.62,5.7,3.61
+2026-11-20,BMO,IESC,"IES Holdings, Inc.",Industrials,Industrials,Q4 2026 Earnings Announcement,176.46,316.0,79.1,2.8662,4.5,57.0,13.26,14.75,7.0,13.04,11.96,9.08
+2026-11-20,BMO,BKE,"Buckle, Inc. (The)",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,38.76,46.0,18.7,0.8838,0.94,6.36,4.34,4.01542,2.03,9.17,9.65,4.86
+2026-11-20,BMO,RLX,RLX Technology Inc.,Consumer Staples,Consumer Defensive,Q3 2026 Earnings Announcement,1.66,2.4,45.2,0.2323,0.175,-24.67,0.73,0.15210691,2.02,14.33,10.88,0.9
+2026-11-23,BMO,CRWD,"CrowdStrike Holdings, Inc.",Technology,Technology,Q3 2027 Earnings Announcement,232.55,256.24,10.2,0.3176,0.34,7.05,0.06,1.65929,236.3,4042.0,140.15,38.1
+2026-11-23,AMC,HPE,Hewlett Packard Enterprise Company,Technology,Technology,Q4 2026 Earnings Announcement,42.81,64.39,50.4,1.2998,1.43,10.02,3.09,5.94401,54.65,12.33,7.2,2.47
+2026-11-23,AMC,A,"Agilent Technologies, Inc.",Healthcare,Healthcare,Q4 2026 Earnings Announcement,176.68,201.13,13.8,1.7605,1.86,5.65,5.14,7.54084,49.83,34.2,23.43,6.21
+2026-11-23,BMO,ZS,"Zscaler, Inc.",Technology,Technology,Q1 2027 Earnings Announcement,259.58,259.73,0.1,1.1944,1.23,2.98,-0.4,5.68848,41.29,,45.63,9.41
+2026-11-23,AMC,ZM,"Zoom Communications, Inc.",Technology,Technology,Q3 2027 Earnings Announcement,87.71,113.12,29.0,1.5301,1.59,3.91,9.84,6.41068,27.45,9.29,13.68,2.37
+2026-11-23,AMC,SYM,Symbotic Inc.,Industrials,Industrials,Q4 2026 Earnings Announcement,32.03,56.15,75.3,0.155,0.17,9.68,0.21,1.08557,19.04,690.52,29.51,34.65
+2026-11-23,AMC,J,Jacobs Solutions Inc.,Industrials,Industrials,Q4 2026 Earnings Announcement,146.42,173.4,18.4,2.1671,2.2,1.52,3.21,9.42429,17.26,45.22,15.54,4.83
+2026-11-23,AMC,SMTC,Semtech Corporation,Technology,Technology,Q3 2027 Earnings Announcement,112.03,188.62,68.4,1.149,1.17,1.83,2.51,6.85953,9.77,38.25,16.33,14.96
+2026-11-23,AMC,AMTM,Amentum Holdings Inc,Industrials,Industrials,Q4 2026 Earnings Announcement,25.14,30.75,22.3,0.6732,0.71,5.47,1.38,3.02142,6.14,18.17,8.32,0.91
+2026-11-23,AMC,CENT,Central Garden & Pet Company,Consumer Staples,Consumer Defensive,Q4 2026 Earnings Announcement,35.66,45.33,27.1,-0.0592,-0.04,32.43,3.03,3.17048,2.04,10.87,11.25,1.25
+2026-11-24,AMC,DELL,Dell Technologies Inc.,Technology,Technology,Q3 2027 Earnings Announcement,302.36,477.24,57.8,6.7212,9.45,40.6,23.78,34.7815,190.87,12.31,8.69,9.4
+2026-11-24,BMO,ADI,"Analog Devices, Inc.",Technology,Technology,Q4 2026 Earnings Announcement,328.54,441.66,34.4,3.9221,4.06,3.52,10.22,19.79483,163.39,32.69,16.6,5.9
+2026-11-24,BMO,MDT,Medtronic plc,Healthcare,Healthcare,Q2 2027 Earnings Announcement,93.15,108.07,16.0,1.3447,1.34,-0.35,5.2,6.30661,111.97,16.81,14.77,2.18
+2026-11-24,AMC,ADSK,"Autodesk, Inc.",Technology,Technology,Q3 2027 Earnings Announcement,222.19,308.42,38.8,3.1296,3.2,2.25,8.8,14.26543,47.72,25.63,15.58,14.11
+2026-11-24,AMC,WDAY,Workday Inc,Technology,Technology,Q3 2027 Earnings Announcement,161.36,200.69,24.4,2.7951,2.82,0.89,4.95,13.15639,42.06,34.03,12.26,7.61
+2026-11-24,BMO,DLTR,Dollar Tree Inc,Consumer Staples,Consumer Defensive,Q3 2027 Earnings Announcement,144.96,153.85,6.1,0.9247,1.16,25.45,8.23,7.99219,27.49,17.18,18.14,7.5
+2026-11-24,AMC,HPQ,HP Inc.,Technology,Technology,Q4 2026 Earnings Announcement,27.06,27.85,2.9,0.7559,0.83,9.8,2.62,3.5415,24.48,10.09,7.64,48.65
+2026-11-24,BMO,BBY,"Best Buy Co., Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,92.07,100.19,8.8,1.5022,1.62,7.84,7.02,7.37661,19.67,13.24,12.48,6.24
+2026-11-24,BMO,SJM,The J. M. Smucker Company,Consumer Staples,Consumer Defensive,Q2 2027 Earnings Announcement,127.44,143.81,12.9,2.5895,3.2,23.58,2.2,10.99941,13.85,58.47,11.59,2.38
+2026-11-24,BMO,BURL,"Burlington Stores, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,221.38,323.0,45.9,1.7533,1.7,-3.04,11.16,13.05585,13.77,19.26,16.96,7.31
+2026-11-24,AMC,NTNX,"Nutanix, Inc.",Technology,Technology,Q1 2027 Earnings Announcement,45.25,70.27,55.3,0.6175,0.73,18.22,5.43,2.68586,12.31,7.75,16.85,21.33
+2026-11-24,BMO,DKS,Dick's Sporting Goods Inc,Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,129.77,167.07,28.7,1.419,1.94,36.72,10.32,13.17754,11.11,12.01,9.85,2.58
+2026-11-24,BMO,ANF,Abercrombie & Fitch Company,Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,180.35,190.36,5.6,3.1326,3.82,21.94,13.14,13.41017,7.56,12.88,13.45,4.87
+2026-11-24,AMC,URBN,"Urban Outfitters, Inc.",Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,70.58,86.36,22.4,1.5566,1.55,-0.42,6.68,6.74404,6.56,11.18,10.46,2.55
+2026-11-24,BMO,VIPS,Vipshop Holdings Limited,Consumer Discretionary,Consumer Cyclical,Q3 2026 Earnings Announcement,12.12,15.04,24.1,2.8254,2.64,-6.56,102.66,2.4318538,5.96,3.93,4.99,0.89
+2026-11-24,BMO,MMED,"MiniMed Group, Inc.",Healthcare,Healthcare,Q2 2027 Earnings Announcement,20.48,26.44,29.1,0.114,0.22,92.98,-1.35,1.10238,5.49,,18.57,1.4
+2026-11-24,BMO,DY,"Dycom Industries, Inc.",Industrials,Industrials,Q3 2027 Earnings Announcement,172.58,291.64,69.0,4.6997,5.23,11.28,10.54,20.18206,5.15,16.13,8.55,3.23
+2026-11-24,BMO,BILI,Bilibili Inc.,Communication Services,Communication Services,Q3 2026 Earnings Announcement,12.86,19.73,53.4,1.8192,1.85,1.69,3.45,1.2145702,4.94,21.0,10.59,2.9
+2026-11-24,BMO,KSS,Kohl's Corporation,Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,21.78,23.96,10.0,-0.0017,1.76,103629.41,4.4,1.86822,2.49,4.82,11.66,0.63
+2026-11-24,BMO,KC,Kingsoft Cloud Holdings Limited,Technology,Technology,Q3 2026 Earnings Announcement,6.94,14.49,108.9,-0.2246,-0.2,10.95,-0.16,0.027919209,2.19,,248.4,2.1
+2026-11-24,AMC,AMBA,Ambarella Inc,Technology,Technology,Q3 2027 Earnings Announcement,32.22,51.8,60.7,0.3233,0.28,-13.39,-1.23,0.02909,1.38,,1107.77,4.29
+2026-11-24,AMC,CLSK,"CleanSpark, Inc.",Finance,Financial Services,Q4 2026 Earnings Announcement,4.36,17.7,306.4,-0.2326,0.04,117.2,-3.62,-2.17333,1.11,,,4.21
+2026-11-25,BMO,DE,Deere & Company,Industrials,Industrials,Q4 2026 Earnings Announcement,613.19,704.05,14.8,4.1688,3.89,-6.69,17.95,26.46296,169.65,34.92,23.17,6.37
+2026-11-25,BMO,BZ,KANZHUN LIMITED - American Depo,Communication Services,Communication Services,Q3 2026 Earnings Announcement,15.1,19.17,26.9,1.9289,2.34,21.31,3.77,1.4278598,7.06,13.31,10.58,2.4
+2026-11-27,AMC,DIDIY,DiDi Global Inc.,Technology,Technology,Q3 2026 Earnings Announcement,3.03,5.1,68.4,-0.3502,-0.18,48.6,0.6,0.2062802,12.4,108.1,14.69,1.15
+2026-11-30,AMC,RBRK,"Rubrik, Inc.",Technology,Technology,Q3 2027 Earnings Announcement,106.2,125.18,17.9,0.0838,0.27,222.2,-1.17,0.86887,21.81,,122.23,-45.8
+2026-11-30,BMO,CHA,Chagee Holdings Limited,Consumer Discretionary,Consumer Cyclical,Q3 2026 Earnings Announcement,13.86,15.45,11.5,2.729,2.76,1.14,7.47,1.6274465,2.46,11.47,8.51,1.8

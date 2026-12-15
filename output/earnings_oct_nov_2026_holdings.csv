@@ -1,58 +1,58 @@
 Earnings Date,Timing,Symbol,Name,Category,Sector,Event,Current Price,Analyst Target Price,Upside to Target (%),EPS Estimate,Reported EPS,Surprise (%),Trailing EPS,Forward EPS,Market Cap ($B),Trailing P/E,Forward P/E,P/B
-2026-11-16,AMC,ATO,Atmos Energy Corporation,Utilities,Utilities,Q4 2026 Earnings Announcement,165.84,184.82,11.4,1.169,1.09,-6.76,8.52,9.81672,28.35,19.87,16.89,1.71
-2026-11-17,AMC,NVDA,NVIDIA Corporation,Technology,Technology,Q3 2027 Earnings Announcement,123.62,232.07,87.7,2.5252,2.68,6.13,9.31,16.62243,3060.72,13.53,7.44,19.52
-2026-11-18,AMC,PANW,"Palo Alto Networks, Inc.",Technology,Technology,Q1 2027 Earnings Announcement,430.13,419.94,-2.4,0.9907,1.05,5.99,0.61,4.92393,361.09,793.61,87.36,10.04
-2026-11-19,BMO,WMT,Walmart Inc.,Consumer Staples,Consumer Defensive,Q3 2027 Earnings Announcement,122.6,136.8,11.6,0.6424,0.65,1.18,2.62,3.2283,971.44,46.53,37.98,10.11
-2026-11-23,BMO,CRWD,"CrowdStrike Holdings, Inc.",Technology,Technology,Q3 2027 Earnings Announcement,227.34,256.24,12.7,0.3176,0.34,7.05,0.06,1.65929,236.3,4042.0,137.01,38.1
-2026-11-24,BMO,DKS,Dick's Sporting Goods Inc,Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,132.28,167.07,26.3,1.419,1.94,36.72,10.32,13.17754,11.11,12.01,10.04,2.58
-,,GOOGL,Alphabet Inc.,Communication Services,Communication Services,No earnings date found,266.59,392.16,47.1,,,,19.19,15.40719,3310.28,14.04,17.3,6.18
-,,AMZN,"Amazon.com, Inc.",Consumer Discretionary,Consumer Cyclical,No earnings date found,253.28,327.2,29.2,,,,12.37,10.93135,2729.13,20.25,23.17,4.38
-,,META,"Meta Platforms, Inc.",Communication Services,Communication Services,No earnings date found,659.14,842.92,27.9,,,,29.34,35.55798,1755.66,23.33,18.54,6.78
-,,AVGO,Broadcom Inc.,Technology,Technology,No earnings date found,348.12,503.13,44.5,,,,9.31,30.7274,1687.74,37.12,11.33,13.67
-,,TSLA,"Tesla, Inc.",Consumer Discretionary,Consumer Cyclical,No earnings date found,362.57,406.72,12.2,,,,0.91,2.16499,1380.18,428.63,167.47,15.71
-,,LLY,Eli Lilly and Company,Healthcare,Healthcare,No earnings date found,1363.35,1509.59,10.7,,,,30.81,51.05136,1293.39,46.9,26.71,27.05
-,,MU,"Micron Technology, Inc.",Technology,Technology,No earnings date found,739.65,1394.58,88.5,,,,74.21,203.72305,1013.54,11.93,3.63,7.82
-,,AMD,"Advanced Micro Devices, Inc.",Technology,Technology,No earnings date found,408.5,643.13,57.4,,,,4.6,17.60615,682.13,89.53,23.2,14.51
-,,XOM,ExxonMobil Holdings Corporation,Energy,Energy,No earnings date found,151.23,184.43,22.0,,,,9.73,12.29652,653.56,16.09,12.3,2.52
-,,JNJ,Johnson & Johnson,Healthcare,Healthcare,No earnings date found,259.54,285.3,9.9,,,,6.59,11.2851,627.39,38.98,23.0,8.04
-,,CSCO,"Cisco Systems, Inc.",Technology,Technology,No earnings date found,119.01,129.04,8.4,,,,3.76,6.04935,469.19,31.37,19.67,8.41
-,,PLTR,Palantir Technologies Inc.,Technology,Technology,No earnings date found,175.89,223.06,26.8,,,,1.43,2.5449,423.81,115.51,69.11,40.03
-,,CVX,Chevron Corporation,Energy,Energy,No earnings date found,196.88,243.17,23.5,,,,13.67,16.49704,389.8,14.45,11.93,2.08
-,,GE,GE Aerospace,Industrials,Industrials,No earnings date found,338.4,377.36,11.5,,,,8.67,9.32615,357.74,39.31,36.29,18.42
-,,MRK,"Merck & Co., Inc.",Healthcare,Healthcare,No earnings date found,138.99,161.1,15.9,,,,0.98,8.96497,343.09,139.86,15.5,7.99
-,,UNH,UnitedHealth Group Incorporated,Healthcare,Healthcare,No earnings date found,339.82,471.31,38.7,,,,17.52,23.45847,300.17,18.9,14.49,3.16
-,,AMAT,"Applied Materials, Inc.",Technology,Technology,No earnings date found,297.27,549.54,84.9,,,,12.63,24.89535,245.91,24.38,11.94,11.78
-,,NFLX,"Netflix, Inc.",Communication Services,Communication Services,No earnings date found,59.41,83.81,41.1,,,,3.46,3.75747,243.34,16.48,15.81,9.89
-,,NVS,Novartis AG,Healthcare,Healthcare,No earnings date found,149.52,157.0,5.0,,,,5.23,9.94595,242.4,27.94,15.03,7.58
-,,WFC,Wells Fargo & Company,Finance,Financial Services,No earnings date found,73.94,96.8,30.9,,,,7.42,7.99021,235.73,10.26,9.25,1.37
-,,LIN,Linde plc,Materials,Basic Materials,No earnings date found,500.69,557.2,11.3,,,,15.06,19.56886,232.3,33.15,25.59,5.55
-,,MCD,McDonald's Corporation,Consumer Discretionary,Consumer Cyclical,No earnings date found,287.52,297.97,3.6,,,,12.64,13.64694,200.29,22.27,21.07,160.46
-,,VZ,Verizon Communications Inc.,Communication Services,Communication Services,No earnings date found,48.54,50.0,3.0,,,,3.92,5.30964,196.75,11.98,9.14,1.8
-,,GEV,GE Vernova Inc.,Industrials,Industrials,No earnings date found,703.58,1121.49,59.4,,,,38.15,26.52442,181.29,17.49,26.53,22.24
-,,COP,ConocoPhillips,Energy,Energy,No earnings date found,125.27,154.0,22.9,,,,9.54,11.379,151.78,13.13,11.01,2.28
-,,T,AT&T Inc.,Communication Services,Communication Services,No earnings date found,22.55,27.22,20.7,,,,1.87,2.58971,151.77,11.55,8.71,1.57
-,,FTNT,"Fortinet, Inc.",Technology,Technology,No earnings date found,168.37,149.82,-11.0,,,,3.07,3.90142,127.19,55.73,43.16,58.38
-,,NET,"Cloudflare, Inc.",Technology,Technology,No earnings date found,311.54,353.7,13.5,,,,-0.67,1.86906,112.69,,166.68,84.42
-,,BMY,Bristol-Myers Squibb Company,Healthcare,Healthcare,No earnings date found,54.87,64.96,18.4,,,,4.51,6.70089,112.07,12.12,8.19,5.45
-,,PWR,"Quanta Services, Inc.",Industrials,Industrials,No earnings date found,589.16,763.02,29.5,,,,11.04,21.72309,89.81,53.39,27.12,8.98
-,,VLO,Valero Energy Corporation,Energy,Energy,No earnings date found,331.09,403.73,21.9,,,,44.59,51.2229,87.83,6.78,6.46,3.99
-,,CEG,Constellation Energy Corporatio,Utilities,Utilities,No earnings date found,235.7,336.86,42.9,,,,12.48,13.38039,82.87,18.96,17.62,2.75
-,,DLR,"Digital Realty Trust, Inc.",Real Estate,Real Estate,No earnings date found,160.88,222.39,38.2,,,,2.56,2.98859,61.53,66.41,53.83,2.32
-,,NKE,"NIKE, Inc.",Consumer Discretionary,Consumer Cyclical,No earnings date found,34.52,36.34,5.3,,,,2.09,1.37011,52.1,16.85,25.2,3.81
-,,AFRM,"Affirm Holdings, Inc.",Finance,Financial Services,No earnings date found,64.59,96.08,48.8,,,,5.76,4.88294,21.9,10.88,13.23,4.06
-,,CIBR,First Trust NASDAQ Cybersecurit,ETF/Fund,ETF/Fund,ETF/fund - no earnings,105.01,,,,,,,,17.32,33.1,,
-,,SOFI,"SoFi Technologies, Inc.",Finance,Financial Services,No earnings date found,12.45,20.47,64.4,,,,0.54,0.89754,16.16,21.9,13.87,1.8
-,,AKAM,"Akamai Technologies, Inc.",Technology,Technology,No earnings date found,108.72,131.87,21.3,,,,2.58,6.90488,15.77,40.65,15.75,2.97
-,,MGM,MGM Resorts International,Consumer Discretionary,Consumer Cyclical,No earnings date found,32.88,37.74,14.8,,,,2.61,1.40553,8.42,12.12,23.39,3.12
-,,HL,Hecla Mining Company,Materials,Basic Materials,No earnings date found,11.67,20.78,78.0,,,,0.57,0.91,7.98,20.84,12.82,4.05
-,,CTVA,"Corteva, Inc.",Materials,Basic Materials,No earnings date found,7.77,12.72,63.8,,,,1.13,0.86604,5.15,6.78,8.97,2.12
-,,IREN,IREN Limited,Finance,Financial Services,No earnings date found,11.54,49.72,330.8,,,,-3.81,0.27,4.9,,42.74,3.23
-,,APLD,Applied Digital Corporation,Technology,Technology,No earnings date found,10.34,52.71,409.7,,,,-1.61,-0.71444,3.13,,,4.15
-,,BUG,Global X Cybersecurity ETF,ETF/Fund,ETF/Fund,ETF/fund - no earnings,53.09,,,,,,,,2.09,39.06,,
-,,USAR,"USA Rare Earth, Inc.",Materials,Basic Materials,No earnings date found,5.41,23.99,343.4,,,,-0.82,-0.6225,2.04,,,1.09
-,,RDW,Redwire Corporation,Industrials,Industrials,No earnings date found,6.18,11.42,84.7,,,,-1.17,-0.276,1.55,,,1.62
-,,BITC,Bitwise Trendwise Bitcoin and T,ETF/Fund,ETF/Fund,ETF/fund - no earnings,37.77,,,,,,,,0.01,,,
-,,FHLC,Fidelity MSCI Health Care Index,ETF/Fund,ETF/Fund,No earnings date found,85.79,,,,,,,,,30.38,,
-,,IVV,iShares Core S&P 500 ETF,ETF/Fund,ETF/Fund,No earnings date found,700.52,,,,,,,,,24.34,,1.79
-,,PIE,Invesco Dorsey Wright Emerging ,ETF/Fund,ETF/Fund,No earnings date found,24.84,,,,,,,,,17.8,,
-,,QQQ,"Invesco QQQ Trust, Series 1",ETF/Fund,ETF/Fund,No earnings date found,631.8,,,,,,,,,27.51,,2.01
+2026-11-16,AMC,ATO,Atmos Energy Corporation,Utilities,Utilities,Q4 2026 Earnings Announcement,164.43,184.27,12.1,1.169,1.09,-6.76,8.52,9.81672,28.35,19.87,16.75,1.71
+2026-11-17,AMC,NVDA,NVIDIA Corporation,Technology,Technology,Q3 2027 Earnings Announcement,121.47,232.07,91.1,2.5252,2.68,6.13,9.31,16.62243,3060.72,13.53,7.31,19.52
+2026-11-18,AMC,PANW,"Palo Alto Networks, Inc.",Technology,Technology,Q1 2027 Earnings Announcement,441.89,421.96,-4.5,0.9907,1.05,5.99,0.61,4.92393,361.09,793.61,89.74,10.04
+2026-11-19,BMO,WMT,Walmart Inc.,Consumer Staples,Consumer Defensive,Q3 2027 Earnings Announcement,121.52,136.8,12.6,0.6424,0.65,1.18,2.62,3.2283,971.44,46.53,37.64,10.11
+2026-11-23,BMO,CRWD,"CrowdStrike Holdings, Inc.",Technology,Technology,Q3 2027 Earnings Announcement,232.55,256.24,10.2,0.3176,0.34,7.05,0.06,1.65929,236.3,4042.0,140.15,38.1
+2026-11-24,BMO,DKS,Dick's Sporting Goods Inc,Consumer Discretionary,Consumer Cyclical,Q3 2027 Earnings Announcement,129.77,167.07,28.7,1.419,1.94,36.72,10.32,13.17754,11.11,12.01,9.85,2.58
+,,GOOGL,Alphabet Inc.,Communication Services,Communication Services,No earnings date found,266.11,392.34,47.4,,,,19.19,15.40719,3310.28,14.04,17.27,6.18
+,,AMZN,"Amazon.com, Inc.",Consumer Discretionary,Consumer Cyclical,No earnings date found,254.86,327.2,28.4,,,,12.37,10.93135,2729.13,20.25,23.32,4.38
+,,META,"Meta Platforms, Inc.",Communication Services,Communication Services,No earnings date found,673.01,842.92,25.2,,,,29.34,35.55798,1755.66,23.33,18.93,6.78
+,,AVGO,Broadcom Inc.,Technology,Technology,No earnings date found,353.79,502.07,41.9,,,,9.31,30.7274,1687.74,37.12,11.51,13.67
+,,TSLA,"Tesla, Inc.",Consumer Discretionary,Consumer Cyclical,No earnings date found,368.35,406.72,10.4,,,,0.91,2.16499,1380.18,428.63,170.14,15.71
+,,LLY,Eli Lilly and Company,Healthcare,Healthcare,No earnings date found,1350.97,1528.23,13.1,,,,30.81,51.05136,1293.39,46.9,26.46,27.05
+,,MU,"Micron Technology, Inc.",Technology,Technology,No earnings date found,769.62,1394.58,81.2,,,,74.21,203.7682,1013.54,11.93,3.78,7.82
+,,AMD,"Advanced Micro Devices, Inc.",Technology,Technology,No earnings date found,412.59,643.13,55.9,,,,4.6,17.60615,682.13,89.53,23.43,14.51
+,,XOM,ExxonMobil Holdings Corporation,Energy,Energy,No earnings date found,148.82,184.43,23.9,,,,9.73,12.29652,653.56,16.09,12.1,2.52
+,,JNJ,Johnson & Johnson,Healthcare,Healthcare,No earnings date found,255.07,286.12,12.2,,,,6.59,11.2851,627.39,38.98,22.6,8.04
+,,CSCO,"Cisco Systems, Inc.",Technology,Technology,No earnings date found,119.41,129.04,8.1,,,,3.76,6.04935,469.19,31.37,19.74,8.41
+,,PLTR,Palantir Technologies Inc.,Technology,Technology,No earnings date found,179.91,223.06,24.0,,,,1.43,2.5449,423.81,115.51,70.69,40.03
+,,CVX,Chevron Corporation,Energy,Energy,No earnings date found,193.92,243.08,25.3,,,,13.67,16.49704,389.8,14.45,11.76,2.08
+,,GE,GE Aerospace,Industrials,Industrials,No earnings date found,333.17,377.36,13.3,,,,8.67,9.32615,357.74,39.31,35.72,18.42
+,,MRK,"Merck & Co., Inc.",Healthcare,Healthcare,No earnings date found,135.68,161.49,19.0,,,,0.98,8.96497,343.09,139.86,15.13,7.99
+,,UNH,UnitedHealth Group Incorporated,Healthcare,Healthcare,No earnings date found,337.0,471.31,39.9,,,,17.52,23.45847,300.17,18.9,14.37,3.16
+,,AMAT,"Applied Materials, Inc.",Technology,Technology,No earnings date found,293.65,549.54,87.1,,,,12.63,24.89535,245.91,24.38,11.8,11.78
+,,NFLX,"Netflix, Inc.",Communication Services,Communication Services,No earnings date found,58.41,83.7,43.3,,,,3.46,3.75747,243.34,16.48,15.55,9.89
+,,NVS,Novartis AG,Healthcare,Healthcare,No earnings date found,149.58,162.1,8.4,,,,5.23,9.94595,242.4,27.94,15.04,7.58
+,,WFC,Wells Fargo & Company,Finance,Financial Services,No earnings date found,72.58,96.8,33.4,,,,7.42,7.99021,235.73,10.26,9.08,1.37
+,,LIN,Linde plc,Materials,Basic Materials,No earnings date found,494.91,558.13,12.8,,,,15.06,19.56886,232.3,33.15,25.29,5.55
+,,MCD,McDonald's Corporation,Consumer Discretionary,Consumer Cyclical,No earnings date found,284.97,297.97,4.6,,,,12.64,13.64694,200.29,22.27,20.88,160.46
+,,VZ,Verizon Communications Inc.,Communication Services,Communication Services,No earnings date found,47.96,49.83,3.9,,,,3.92,5.30964,196.75,11.98,9.03,1.8
+,,GEV,GE Vernova Inc.,Industrials,Industrials,No earnings date found,720.72,1116.46,54.9,,,,38.15,26.52442,181.29,17.49,27.17,22.24
+,,COP,ConocoPhillips,Energy,Energy,No earnings date found,124.8,154.0,23.4,,,,9.54,11.07151,151.78,13.13,11.27,2.28
+,,T,AT&T Inc.,Communication Services,Communication Services,No earnings date found,22.34,27.17,21.7,,,,1.87,2.58971,151.77,11.55,8.62,1.57
+,,FTNT,"Fortinet, Inc.",Technology,Technology,No earnings date found,172.01,149.82,-12.9,,,,3.07,3.90142,127.19,55.73,44.09,58.38
+,,NET,"Cloudflare, Inc.",Technology,Technology,No earnings date found,334.98,361.53,7.9,,,,-0.67,1.86906,112.69,,179.22,84.42
+,,BMY,Bristol-Myers Squibb Company,Healthcare,Healthcare,No earnings date found,53.41,64.58,20.9,,,,4.51,6.70089,112.07,12.12,7.97,5.45
+,,PWR,"Quanta Services, Inc.",Industrials,Industrials,No earnings date found,590.54,763.02,29.2,,,,11.04,21.72309,89.81,53.39,27.18,8.98
+,,VLO,Valero Energy Corporation,Energy,Energy,No earnings date found,325.54,400.29,23.0,,,,44.59,51.2229,87.83,6.78,6.36,3.99
+,,CEG,Constellation Energy Corporatio,Utilities,Utilities,No earnings date found,241.4,337.17,39.7,,,,12.48,13.38039,82.87,18.96,18.04,2.75
+,,DLR,"Digital Realty Trust, Inc.",Real Estate,Real Estate,No earnings date found,165.79,222.45,34.2,,,,2.56,2.98859,61.53,66.41,55.47,2.32
+,,NKE,"NIKE, Inc.",Consumer Discretionary,Consumer Cyclical,No earnings date found,33.82,36.34,7.5,,,,2.09,1.37011,52.1,16.85,24.68,3.81
+,,AFRM,"Affirm Holdings, Inc.",Finance,Financial Services,No earnings date found,65.24,96.08,47.3,,,,5.76,4.88294,21.9,10.88,13.36,4.06
+,,CIBR,First Trust NASDAQ Cybersecurit,ETF/Fund,ETF/Fund,ETF/fund - no earnings,106.88,,,,,,,,17.32,33.1,,
+,,SOFI,"SoFi Technologies, Inc.",Finance,Financial Services,No earnings date found,12.22,20.47,67.4,,,,0.54,0.89754,16.16,21.9,13.62,1.8
+,,AKAM,"Akamai Technologies, Inc.",Technology,Technology,No earnings date found,109.69,131.57,20.0,,,,2.58,6.90488,15.77,40.65,15.89,2.97
+,,MGM,MGM Resorts International,Consumer Discretionary,Consumer Cyclical,No earnings date found,33.03,37.74,14.3,,,,2.61,1.40553,8.42,12.12,23.5,3.12
+,,HL,Hecla Mining Company,Materials,Basic Materials,No earnings date found,11.76,20.78,76.7,,,,0.57,0.90429,7.98,20.84,13.0,4.05
+,,CTVA,"Corteva, Inc.",Materials,Basic Materials,No earnings date found,7.72,12.61,63.2,,,,1.13,0.86604,5.15,6.78,8.92,2.12
+,,IREN,IREN Limited,Finance,Financial Services,No earnings date found,12.2,49.72,307.7,,,,-3.81,0.27,4.9,,45.17,3.23
+,,APLD,Applied Digital Corporation,Technology,Technology,No earnings date found,10.68,52.71,393.7,,,,-1.61,-0.71444,3.13,,,4.15
+,,BUG,Global X Cybersecurity ETF,ETF/Fund,ETF/Fund,ETF/fund - no earnings,54.28,,,,,,,,2.09,39.06,,
+,,USAR,"USA Rare Earth, Inc.",Materials,Basic Materials,No earnings date found,4.97,23.99,382.1,,,,-0.82,-0.6225,2.04,,,1.09
+,,RDW,Redwire Corporation,Industrials,Industrials,No earnings date found,6.28,11.42,81.9,,,,-1.17,-0.276,1.55,,,1.62
+,,BITC,Bitwise Trendwise Bitcoin and T,ETF/Fund,ETF/Fund,ETF/fund - no earnings,37.78,,,,,,,,0.01,,,
+,,FHLC,Fidelity MSCI Health Care Index,ETF/Fund,ETF/Fund,No earnings date found,85.0,,,,,,,,,30.38,,
+,,IVV,iShares Core S&P 500 ETF,ETF/Fund,ETF/Fund,No earnings date found,695.46,,,,,,,,,24.34,,1.79
+,,PIE,Invesco Dorsey Wright Emerging ,ETF/Fund,ETF/Fund,No earnings date found,24.56,,,,,,,,,17.8,,
+,,QQQ,"Invesco QQQ Trust, Series 1",ETF/Fund,ETF/Fund,No earnings date found,634.04,,,,,,,,,27.51,,2.01
