@@ -1,9 +1,9 @@
 Earnings Date,Timing,Symbol,Name,Category,Sector,Event,Current Price,Analyst Target Price,Upside to Target (%),EPS Estimate,Reported EPS,Surprise (%),Trailing EPS,Forward EPS,Market Cap ($B),Trailing P/E,Forward P/E,P/B
-,,GOOGL,Alphabet Inc.,Communication Services,Communication Services,No earnings date found,292.91,391.76,33.7,,,,19.19,15.39839,3596.61,15.26,19.02,6.18
+,,GOOGL,Alphabet Inc.,Communication Services,Communication Services,No earnings date found,292.91,391.76,33.7,,,,19.19,15.46639,3596.61,15.26,18.94,6.18
 ,,NVDA,NVIDIA Corporation,Technology,Technology,No earnings date found,141.83,233.39,64.6,,,,9.31,16.64063,3379.44,14.94,8.52,19.52
 ,,AMZN,"Amazon.com, Inc.",Consumer Discretionary,Consumer Cyclical,No earnings date found,274.21,327.2,19.3,,,,12.37,10.93135,2954.58,21.92,25.08,4.38
 ,,AVGO,Broadcom Inc.,Technology,Technology,No earnings date found,398.38,502.07,26.0,,,,9.31,30.80855,1911.92,42.05,12.93,13.67
-,,META,"Meta Platforms, Inc.",Communication Services,Communication Services,No earnings date found,736.89,840.88,14.1,,,,29.34,35.55798,1866.62,24.81,20.72,6.78
+,,META,"Meta Platforms, Inc.",Communication Services,Communication Services,No earnings date found,736.89,840.88,14.1,,,,29.34,35.55736,1866.62,24.81,20.72,6.78
 ,,TSLA,"Tesla, Inc.",Consumer Discretionary,Consumer Cyclical,No earnings date found,393.52,407.37,3.5,,,,0.91,2.16031,1550.11,481.4,182.16,15.71
 ,,LLY,Eli Lilly and Company,Healthcare,Healthcare,No earnings date found,1349.81,1531.43,13.5,,,,30.81,50.88963,1250.47,45.34,26.52,27.05
 ,,WMT,Walmart Inc.,Consumer Staples,Consumer Defensive,No earnings date found,124.71,136.52,9.5,,,,2.62,3.2283,976.74,46.78,38.63,10.11
@@ -51,8 +51,8 @@ Earnings Date,Timing,Symbol,Name,Category,Sector,Event,Current Price,Analyst Tar
 ,,USAR,"USA Rare Earth, Inc.",Materials,Basic Materials,No earnings date found,6.1,20.34,233.8,,,,-0.82,-0.6225,2.2,,,1.09
 ,,BUG,Global X Cybersecurity ETF,ETF/Fund,ETF/Fund,ETF/fund - no earnings,61.36,,,,,,,,2.09,39.06,,
 ,,RDW,Redwire Corporation,Industrials,Industrials,No earnings date found,6.32,11.33,79.3,,,,-1.17,-0.276,1.6,,,1.62
-,,BITC,Bitwise Trendwise Bitcoin and T,ETF/Fund,ETF/Fund,ETF/fund - no earnings,37.84,,,,,,,,0.01,,,
+,,BITC,Bitwise Trendwise Bitcoin and T,ETF/Fund,ETF/Fund,ETF/fund - no earnings,37.81,,,,,,,,0.01,,,
 ,,FHLC,Fidelity MSCI Health Care Index,ETF/Fund,ETF/Fund,No earnings date found,87.28,,,,,,,,,30.38,,
 ,,IVV,iShares Core S&P 500 ETF,ETF/Fund,ETF/Fund,No earnings date found,742.88,,,,,,,,,24.34,,1.79
-,,PIE,Invesco Dorsey Wright Emerging ,ETF/Fund,ETF/Fund,No earnings date found,25.83,,,,,,,,,17.8,,
+,,PIE,Invesco Dorsey Wright Emerging ,ETF/Fund,ETF/Fund,No earnings date found,25.66,,,,,,,,,17.8,,
 ,,QQQ,"Invesco QQQ Trust, Series 1",ETF/Fund,ETF/Fund,No earnings date found,680.84,,,,,,,,,27.51,,2.01
