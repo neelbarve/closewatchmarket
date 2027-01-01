@@ -18,7 +18,7 @@ Earnings Date,Timing,Symbol,Name,Category,Sector,Event,Current Price,Analyst Tar
 ,,GE,GE Aerospace,Industrials,Industrials,No earnings date found,340.96,379.27,11.2,,,,8.67,9.34434,363.15,39.9,36.49,18.42
 ,,MRK,"Merck & Co., Inc.",Healthcare,Healthcare,No earnings date found,137.39,161.38,17.5,,,,0.98,8.96497,338.23,137.88,15.33,7.99
 ,,UNH,UnitedHealth Group Incorporated,Healthcare,Healthcare,No earnings date found,350.1,464.69,32.7,,,,17.52,23.63418,313.16,19.72,14.81,3.16
-,,CRWD,"CrowdStrike Holdings, Inc.",Technology,Technology,No earnings date found,269.57,257.89,-4.3,,,,0.11,1.6597,280.43,2390.4,162.42,41.88
+,,CRWD,"CrowdStrike Holdings, Inc.",Technology,Technology,No earnings date found,269.57,254.8,-5.5,,,,0.11,1.66007,280.43,2390.4,162.38,41.88
 ,,NFLX,"Netflix, Inc.",Communication Services,Communication Services,No earnings date found,62.34,83.24,33.5,,,,3.46,3.7584,255.74,17.32,16.59,9.89
 ,,WFC,Wells Fargo & Company,Finance,Financial Services,No earnings date found,78.06,96.96,24.2,,,,7.42,7.99021,245.45,10.68,9.77,1.37
 ,,NVS,Novartis AG,Healthcare,Healthcare,No earnings date found,149.72,162.1,8.3,,,,5.23,9.94595,239.29,27.5,15.05,7.56
@@ -45,7 +45,7 @@ Earnings Date,Timing,Symbol,Name,Category,Sector,Event,Current Price,Analyst Tar
 ,,DKS,Dick's Sporting Goods Inc,Consumer Discretionary,Consumer Cyclical,No earnings date found,121.95,166.87,36.8,,,,10.32,13.17754,10.32,11.16,9.25,2.58
 ,,MGM,MGM Resorts International,Consumer Discretionary,Consumer Cyclical,No earnings date found,31.79,36.95,16.2,,,,2.61,1.42543,8.13,11.72,22.3,3.12
 ,,HL,Hecla Mining Company,Materials,Basic Materials,No earnings date found,11.35,20.38,79.5,,,,0.57,0.85353,7.41,19.35,13.3,4.05
-,,IREN,IREN Limited,Finance,Financial Services,No earnings date found,12.63,47.67,277.4,,,,-3.81,0.45,5.99,,28.07,3.23
+,,IREN,IREN Limited,Finance,Financial Services,No earnings date found,12.63,46.32,266.8,,,,-3.81,0.45,5.99,,28.07,3.23
 ,,CTVA,"Corteva, Inc.",Materials,Basic Materials,No earnings date found,7.5,12.38,65.1,,,,1.13,0.85891,4.95,6.52,8.73,2.12
 ,,APLD,Applied Digital Corporation,Technology,Technology,No earnings date found,10.71,49.12,358.6,,,,-1.61,-0.90547,3.31,,,4.15
 ,,USAR,"USA Rare Earth, Inc.",Materials,Basic Materials,No earnings date found,6.45,17.9,177.5,,,,-0.82,-0.6225,3.12,,,1.09
